@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/pin/ontologies/2026/11/Komponen-/"
+     xml:base="http://www.semanticweb.org/pin/ontologies/2026/11/Komponen-/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#CPUSeries -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#CPUSeries">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#MemoryGeneration"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#MemoryGeneration"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#MemoryGeneration"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#Memory -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Memory">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Motherboard"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PSU"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Processor"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Storage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#MemoryGeneration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#MemoryGeneration">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#Motherboard -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Motherboard">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PSU"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Processor"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Storage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#PSU -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PSU">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Processor"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Storage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#Processor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Processor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Storage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#Storage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Storage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
