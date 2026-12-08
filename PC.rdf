@@ -517,9 +517,403 @@
     <owl:Class rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Storage">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Component"/>
     </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_lga1700 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_lga1700">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+        <rdfs:label>LGA1700</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_am5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_am5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Socket"/>
+        <rdfs:label>AM5</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#MemoryGeneration"/>
+        <rdfs:label>DDR4</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#MemoryGeneration"/>
+        <rdfs:label>DDR5</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_intel -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_intel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer"/>
+        <rdfs:label>Intel</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_amd -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_amd">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer"/>
+        <rdfs:label>AMD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_asus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_asus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer"/>
+        <rdfs:label>ASUS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Manufacturer"/>
+        <rdfs:label>Corsair</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#series_i5_13 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#series_i5_13">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#CPUSeries"/>
+        <predecessorOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#series_i5_14"/>
+        <rdfs:label>Core i5 13th Gen</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#series_i5_14 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#series_i5_14">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#CPUSeries"/>
+        <successorOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#series_i5_13"/>
+        <rdfs:label>Core i5 14th Gen</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b760 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b760">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Motherboard"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_14600k"/>
+        <hasMemoryGeneration rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr5"/>
+        <hasSocket rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_lga1700"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_asus"/>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</releaseYear>
+        <rdfs:label>ROG Strix B760-F Gaming</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b650 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b650">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Motherboard"/>
+        <hasMemoryGeneration rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr5"/>
+        <hasSocket rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_am5"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_asus"/>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</releaseYear>
+        <rdfs:label>TUF Gaming B650-Plus</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_h610 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_h610">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#Motherboard"/>
+        <hasMemoryGeneration rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr4"/>
+        <hasSocket rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_lga1700"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_asus"/>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</releaseYear>
+        <rdfs:label>Prime H610M-A D4</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_750w -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_750w">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PSU"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#gpu_rtx4070"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair"/>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</releaseYear>
+        <wattageOutput rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">750</wattageOutput>
+        <rdfs:label>RM750e 750W</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_650w -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_650w">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PSU"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair"/>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</releaseYear>
+        <wattageOutput rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">650</wattageOutput>
+        <rdfs:label>RM650 650W</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_450w -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_450w">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PSU"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair"/>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</releaseYear>
+        <wattageOutput rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">450</wattageOutput>
+        <rdfs:label>CV450 450W</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_13600k -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_13600k">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#CPU"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_h610"/>
+        <hasSocket rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_lga1700"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_intel"/>
+        <predecessorOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_14600k"/>
+        <baseClockGHz rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.5</baseClockGHz>
+        <coreCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</coreCount>
+        <hasIntegratedGraphics rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hasIntegratedGraphics>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</releaseYear>
+        <tdpWatt rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">125</tdpWatt>
+        <rdfs:label>Core i5-13600K</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_14600k -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_14600k">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#CPU"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b760"/>
+        <hasSocket rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_lga1700"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_intel"/>
+        <successorOf rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_13600k"/>
+        <baseClockGHz rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.5</baseClockGHz>
+        <coreCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</coreCount>
+        <hasIntegratedGraphics rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hasIntegratedGraphics>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</releaseYear>
+        <tdpWatt rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">125</tdpWatt>
+        <rdfs:label>Core i5-14600K</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_7600x -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_7600x">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#CPU"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b650"/>
+        <hasSocket rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sock_am5"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_amd"/>
+        <baseClockGHz rdf:datatype="http://www.w3.org/2001/XMLSchema#float">4.7</baseClockGHz>
+        <coreCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</coreCount>
+        <hasIntegratedGraphics rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hasIntegratedGraphics>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</releaseYear>
+        <tdpWatt rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</tdpWatt>
+        <rdfs:label>Ryzen 5 7600X</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#gpu_rtx4070 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#gpu_rtx4070">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#GPU"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b760"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1"/>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</releaseYear>
+        <tdpWatt rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</tdpWatt>
+        <rdfs:label>GeForce RTX 4070</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#gpu_rx6600 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#gpu_rx6600">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#GPU"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_amd"/>
+        <isOverclockable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isOverclockable>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</releaseYear>
+        <tdpWatt rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">132</tdpWatt>
+        <rdfs:label>Radeon RX 6600</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#hdd_2tb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#hdd_2tb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#HDD"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1"/>
+        <capacityGB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</capacityGB>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</releaseYear>
+        <rdfs:label>HDD 2TB 7200RPM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr5_32gb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr5_32gb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#DDR5RAM"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b760"/>
+        <hasMemoryGeneration rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr5"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair"/>
+        <capacityGB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</capacityGB>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</releaseYear>
+        <rdfs:label>Vengeance DDR5 32GB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr5_16gb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr5_16gb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#DDR5RAM"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b650"/>
+        <hasMemoryGeneration rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr5"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair"/>
+        <capacityGB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</capacityGB>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</releaseYear>
+        <rdfs:label>Vengeance DDR5 16GB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr4_16gb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr4_16gb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#DDR4RAM"/>
+        <compatibleWith rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_h610"/>
+        <hasMemoryGeneration rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mgen_ddr4"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mfg_corsair"/>
+        <capacityGB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</capacityGB>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</releaseYear>
+        <rdfs:label>Vengeance LPX DDR4 16GB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#nvme_1tb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#nvme_1tb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#NVMeSSD"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1"/>
+        <capacityGB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</capacityGB>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</releaseYear>
+        <rdfs:label>990 Pro NVMe 1TB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#nvme_500gb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#nvme_500gb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#NVMeSSD"/>
+        <capacityGB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">500</capacityGB>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</releaseYear>
+        <rdfs:label>980 NVMe 500GB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#sata_512gb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sata_512gb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#SATASSD"/>
+        <isPartOfBuild rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1"/>
+        <capacityGB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">512</capacityGB>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</releaseYear>
+        <rdfs:label>870 Evo SATA 512GB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_gaming_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#GamingBuild"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_14600k"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr5_32gb"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#gpu_rtx4070"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_b760"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#nvme_1tb"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_750w"/>
+        <rdfs:label>Gaming Build 01</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pin/ontologies/2026/11/PC#build_office_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#OfficeBuild"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#PCBuild"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#cpu_13600k"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#ddr4_16gb"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#hdd_2tb"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#mobo_h610"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#psu_450w"/>
+        <includesComponent rdf:resource="http://www.semanticweb.org/pin/ontologies/2026/11/PC#sata_512gb"/>
+        <rdfs:label>Office Build 01</rdfs:label>
+    </owl:NamedIndividual>
 </rdf:RDF>
 
 
 
 <!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
-
