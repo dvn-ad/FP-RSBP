@@ -1,0 +1,14 @@
+PREFIX PC: <http://www.semanticweb.org/pin/ontologies/2026/11/PC#>
+PREFIX K: <http://www.semanticweb.org/pin/ontologies/2026/11/Komponen-/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?buildLabel ?cpuLabel (?mfgLabel AS ?MerekCPU)
+WHERE {
+  ?cpu a PC:CPU ;
+       K:isPartOfBuild ?build ;
+       K:manufacturedBy ?mfg ;
+       rdfs:label ?cpuLabel .
+  ?build rdfs:label ?buildLabel .
+  ?mfg rdfs:label ?mfgLabel .
+}
+ORDER BY ?buildLabel ?MerekCPU
