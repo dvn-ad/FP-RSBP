@@ -1,25 +1,35 @@
 #SPARQL
+# CQ3: Semua komponen Storage yang memiliki kapasitas >= 1 TB (1000 GB)
 PREFIX pc: <http://www.semanticweb.org/pin/ontologies/2026/11/PC#>
 PREFIX prop: <http://www.semanticweb.org/pin/ontologies/2026/11/Komponen-/>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
-# CQ3: Semua komponen Storage yang memiliki kapasitas >= 1 TB (1000 GB)
 SELECT ?storageLabel ?kapasitasGB WHERE {
   ?s rdf:type/rdfs:subClassOf* pc:Storage ;
      rdfs:label ?storageLabel ;
-     pc:capacityGB ?kapasitasGB .
+     prop:capacityGB ?kapasitasGB .
   FILTER (?kapasitasGB >= 1000)
 }
 
 # CQ4: Motherboard apa saja yang memiliki socket AM5
+PREFIX pc: <http://www.semanticweb.org/pin/ontologies/2026/11/PC#>
+PREFIX prop: <http://www.semanticweb.org/pin/ontologies/2026/11/Komponen-/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
 SELECT ?moboLabel WHERE {
   ?m rdf:type pc:Motherboard ;
-     pc:hasSocket pc:sock_am5 ;
+     prop:hasSocket pc:sock_am5 ;
      rdfs:label ?moboLabel .
 }
-
 # CQ5: Komponen penghasil tampilan grafis (GPU dedicated atau CPU dengan integrated graphics)
+PREFIX pc: <http://www.semanticweb.org/pin/ontologies/2026/11/PC#>
+PREFIX prop: <http://www.semanticweb.org/pin/ontologies/2026/11/Komponen-/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+
 SELECT ?komponenLabel ?tipe WHERE {
   {
     ?c rdf:type pc:GPU ;
@@ -29,7 +39,7 @@ SELECT ?komponenLabel ?tipe WHERE {
   UNION
   {
     ?c rdf:type pc:CPU ;
-       pc:hasIntegratedGraphics true ;
+       prop:hasIntegratedGraphics true ;
        rdfs:label ?komponenLabel .
     BIND("CPU (iGPU)" AS ?tipe)
   }
