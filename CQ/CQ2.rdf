@@ -1,0 +1,13 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX pc: <http://www.semanticweb.org/pin/ontologies/2026/11/PC#>
+
+SELECT ?build ?buildName
+WHERE {
+  ?build rdf:type/rdfs:subClassOf* pc:PCBuild .
+  OPTIONAL { ?build rdfs:label ?buildName . }
+  FILTER NOT EXISTS {
+    ?build pc:includesComponent ?psu .
+    ?psu rdf:type/rdfs:subClassOf* pc:PSU .
+  }
+}

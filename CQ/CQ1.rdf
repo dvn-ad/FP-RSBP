@@ -1,0 +1,10 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX pc: <http://www.semanticweb.org/pin/ontologies/2026/11/PC#>
+
+SELECT ?build ?buildName ?kategori
+WHERE {
+  VALUES ?kategori { pc:GamingBuild pc:OfficeBuild }
+  ?build rdf:type ?kategori .
+  OPTIONAL { ?build rdfs:label ?buildName . }
+}
